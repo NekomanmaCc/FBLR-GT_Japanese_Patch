@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+patch/**/*.txt text eol=crlf
+
+# バイト単位で固定 (パッチのハッシュに影響する)
+*.fnt binary
+*.dds binary
+*.png binary

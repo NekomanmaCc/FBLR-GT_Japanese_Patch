@@ -1,0 +1,17 @@
+# 配布物の出力先
+dist/
+
+# ゲームのデータはコミットしない
+*.exe
+*.dll
+*.dpc
+*.lpc
+*.jp_orig
+*.jp_tmp
+extracted/
+ssxtxt_*.bin
+ssxtxt_*.txt
+ssxtxt_*.tsv
+
+__pycache__/
+*.pyc
